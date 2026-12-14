@@ -1,0 +1,14 @@
+# Núcleo portable del coprocesador
+
+Lógica de negocio independiente del MCU. Solo usa `hal/avp3_hal.h` y `lib/AVP3Alfa_Bridge`.
+Se compila y se prueba en host (`tests/host/test_core.c`) con un HAL falso.
+
+| Servicio | Responsabilidad | Estado |
+|---|---|---|
+| `Bridge` | Recepción/emisión de tramas con la MEGA, handshake de época, idempotencia | [Propuesta] solo recepción |
+| `ModemService` | Único cliente AT; encendido, verificación real de radio (`AT+CFUN?`), voz/SMS, `+CMGS` = `SMS_SUBMITTED` | [Pendiente] |
+| `Directory` | 200 contactos, autorización por E.164 completo, fail-closed, generaciones crecientes | [Pendiente] |
+| `Diagnostics` | Contadores, registros acotados con teléfonos enmascarados | [Pendiente] |
+
+Watchdog: `avp3_core_tick()` lo alimenta solo cuando todos los servicios requeridos reportaron progreso
+desde la última alimentación ([Propuesta]; criterio exacto de "progreso" por servicio [Pendiente]).
