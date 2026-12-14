@@ -1,0 +1,12 @@
+build/
+reference/
+*.elf
+*.hex
+*.uf2
+*.bin
+*.map
+.vscode/
+.idea/
+.DS_Store
+__pycache__/
+.env
