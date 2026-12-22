@@ -6,6 +6,7 @@ Se compila y se prueba en host (`tests/host/test_core.c`) con un HAL falso.
 | Servicio | Responsabilidad | Estado |
 |---|---|---|
 | `Bridge` | Recepción/emisión de tramas con la MEGA, handshake de época, idempotencia | [Propuesta] solo recepción |
+| `avp3_at` (motor AT) | Transacciones AT por líneas, avisos (URC) y texto de SMS por longitud. Base de `ModemService`; diseño en ADR-003 | [Propuesta] probado en host, sin módem real y sin conectar a `avp3_core_tick()` |
 | `ModemService` | Único cliente AT; encendido, verificación real de radio (`AT+CFUN?`), voz/SMS, `+CMGS` = `SMS_SUBMITTED` | [Pendiente] |
 | `Directory` | 200 contactos, autorización por E.164 completo, fail-closed, generaciones crecientes | [Pendiente] |
 | `Diagnostics` | Contadores, registros acotados con teléfonos enmascarados | [Pendiente] |
