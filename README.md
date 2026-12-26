@@ -40,4 +40,12 @@ tools/build_mega.sh        # requiere arduino-cli 1.5.1 + arduino:avr 1.8.8; NO 
 
 Colaboradores y agentes: **`AGENTS.md`** es obligatorio. Resumen: evidencia clasificada en cada PR, nada de flasheo, banco, SMS o llamadas sin autorización explícita del propietario, y el repositorio LTS es de solo lectura.
 
+## Colaborar
+
+Lee [`CONTRIBUTING.md`](CONTRIBUTING.md). Se puede ayudar sin hardware: el núcleo del coprocesador se prueba en PC. *English issues and pull requests are welcome.* Las fallas de seguridad se reportan en privado, según [`SECURITY.md`](SECURITY.md).
+
+## Licencia y créditos
+
+Licencia [MIT](LICENSE). AVP nació sobre la librería [GPRS_SIM900](https://github.com/Seeed-Studio/GPRS_SIM900) de Seeed Studio; sus autores y aportes están en [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).
+
 Propietario y autoridad de aprobación: Erick Martínez.

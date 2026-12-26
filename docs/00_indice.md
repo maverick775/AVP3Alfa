@@ -8,6 +8,8 @@
 | `decisiones/ADR-001-configuracion-rf-persistente.md` | Tabla RF persistente en la MEGA | v0.2/04 | PROPUESTO |
 | `decisiones/ADR-002-persistencia-y-toolchain-pico.md` | FRAM SPI + Pico SDK | v0.3/09 | PROPUESTO; toolchain sujeta a DB-11 |
 | `decisiones/ADR-003-motor-at.md` | Motor AT propio del coprocesador y plan de migración | nuevo | PROPUESTO |
+| `decisiones/ADR-004-licencia-y-colaboracion.md` | Licencia MIT y reglas de colaboración | nuevo | ACEPTADO (licencia) |
+| `diseno/modem-service.md` | SIM800Manager sin librería externa: diseño y aportes de Seeed | nuevo | PROPUESTO |
 | `contrato-mega-pico.md` | Quién decide y quién ejecuta; operación degradada | v0.2/02 | PROPUESTO |
 | `bridge/especificacion.md` | Protocolo MEGA–Pico (COBS + CRC-16) | v0.2/03 | PROPUESTO. Ver nota C-01 |
 | `matriz-funcional.md` | Comportamiento del clásico que no debe cambiar | v0.2/01 | Vigente |
